@@ -2,7 +2,7 @@
 
 **Estimate a cow's body weight from a few photos. No scale, no code.**
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cattlescale-q8ach7snj6psxuvmhxbhma.streamlit.app)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 
@@ -17,7 +17,7 @@ farmers, cattle traders, students and researchers who do not have a weighing sca
 
 ## 🚀 Use it (no coding)
 
-**Option 1: Web app.** Open the hosted app (link added after deployment), upload photos,
+**Option 1: Web app.** Open the [hosted app](https://cattlescale-q8ach7snj6psxuvmhxbhma.streamlit.app), upload photos,
 click **Estimate weight**.
 
 **Option 2: Run on your own computer.** Install [Python 3.10+](https://www.python.org/downloads/),
