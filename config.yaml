@@ -1,0 +1,35 @@
+# ============================================================
+# Cattle CV Project — Configuration
+# ============================================================
+
+paths:
+  raw_images_dir: "data/raw"          # folder of raw camera images
+  labels_csv: "data/labels.csv"       # image_filename,weight_kg,bcs
+  processed_dir: "data/processed"     # auto-generated crops + features
+  models_dir: "models"                # trained model artifacts saved here
+
+detection:
+  yolo_model: "yolov8n.pt"            # pretrained COCO model (auto-downloads)
+  cow_class_id: 19                    # COCO class index for "cow"
+  confidence_threshold: 0.35
+
+calibration:
+  # Since the camera is FIXED at the collection point, this ratio only
+  # needs to be measured ONCE using a reference object of known length
+  # (e.g. a 100 cm stick/board placed at the same distance the cattle
+  # will stand). Use scripts/calibrate_camera.py to compute this value.
+  pixels_per_cm: 8.0                  # PLACEHOLDER — replace after calibration
+
+training:
+  test_size: 0.2
+  random_state: 42
+  n_estimators: 300
+
+feed_recommendation:
+  # Simplified heuristic, based on general dry-matter-intake (DMI)
+  # guidance (~2.5-3% of body weight/day for maintenance), adjusted by
+  # body condition score. This is a STARTING POINT — replace with
+  # NRC/ICAR feeding standard tables for production use.
+  base_dmi_pct_of_bw: 2.5
+  ideal_bcs: 3.0
+  dmi_adjustment_per_bcs_point: 0.10   # +/-10% DMI per BCS point away from ideal

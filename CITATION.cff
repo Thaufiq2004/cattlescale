@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use CattleScale, please cite it (and the CID dataset it is trained on)."
+title: "CattleScale: cattle body-weight estimation from photos"
+authors:
+  - name: "Md. Thaufiq"
+repository-code: "https://github.com/Thaufiq2004/cattlescale"
+license: MIT

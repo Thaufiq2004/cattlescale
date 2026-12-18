@@ -1,0 +1,15 @@
+# data is large and has its own license: download CID separately
+data/
+# keep only the exported app models
+models/*
+!models/cattlescale_full.joblib
+!models/cattlescale_photo.joblib
+!models/model_card.json
+!models/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.Rhistory
+*.bak_*
+src/train_old.py
