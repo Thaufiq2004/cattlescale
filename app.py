@@ -5,6 +5,11 @@ import cv2
 import numpy as np
 import streamlit as st
 from PIL import Image, ImageOps
+try:
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
 
 from src import cattlescale_infer as cs
 
@@ -58,7 +63,7 @@ with st.expander("📸 How to take good photos (read first)"):
     )
 
 st.subheader("1. Upload photos")
-files = st.file_uploader("Photos of ONE animal (JPG or PNG)", type=["jpg", "jpeg", "png"],
+files = st.file_uploader("Photos of ONE animal (JPG, PNG, or HEIC)", type=["jpg", "jpeg", "png", "heic", "heif"],
                          accept_multiple_files=True)
 if len(files) > 4:
     st.warning("Using the first 4 photos only.")
